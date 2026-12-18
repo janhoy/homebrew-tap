@@ -3,8 +3,11 @@
 Homebrew casks and formulae by Jan Høydahl.
 
 ```bash
+brew trust --cask janhoy/tap/screenfreeze
 brew install --cask janhoy/tap/screenfreeze
 ```
+
+Homebrew only loads casks from third-party taps once you trust them; the first line trusts just that cask.
 
 | Cask | What it is |
 | ---- | ---------- |
